@@ -1,5 +1,5 @@
 ### master 
-up to date with AppStore V 2.0.2
+up to date with AppStore **v2.0.2**
 only merge from develop when a new version makes it into the AppStore
 ### develop 
 current development branch 
