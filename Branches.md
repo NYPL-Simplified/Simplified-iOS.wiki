@@ -3,7 +3,7 @@
 * only merge from develop when a new version makes it into the AppStore
 ### develop 
 * current development branch 
-* All PR should be go towards develop
+* All PR should go towards develop
 * PR from develop to master when AppStore Version is ready 
 ### single_library 
 * last version before multi library was introduced 
